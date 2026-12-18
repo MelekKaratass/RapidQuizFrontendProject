@@ -2,6 +2,15 @@
 
 Rapid Quiz için Vue 3 ve TypeScript arayüzü. Backend, aynı üst dizindeki `RapidQuizBackendProject` klasöründe bağımsız bir depodur.
 
+## Teknoloji yığını
+
+- Vue 3
+- TypeScript
+- Vite
+- Axios ile backend API istekleri
+- Vue Router
+- Pinia
+
 ## Ekran görüntüleri
 
 **Masaüstü görünümü**
